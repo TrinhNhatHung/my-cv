@@ -5,25 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Simple CV landing page for Trinh Nhat Hung, Java Developer."
+      content="Paper-style CV landing page for Trinh Nhat Hung, Java Developer."
     />
     <title>Trinh Nhat Hung | Java Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Newsreader:opsz,wght@6..72,500;6..72,700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="page">
-      <header class="topbar">
-        <div>
-          <p class="topbar-label">Curriculum Vitae</p>
-          <h1>Trinh Nhat Hung</h1>
-          <p class="topbar-role">Java Developer</p>
-        </div>
+    <div class="page-shell">
+      <header class="preview-bar">
         <button
           class="theme-toggle"
           type="button"
@@ -35,128 +30,22 @@
         </button>
       </header>
 
-      <main class="resume-layout">
-        <aside class="sidebar">
-          <section class="panel intro-panel">
-            <p class="intro-role">Java Developer</p>
-            <h2>Trinh Nhat Hung</h2>
-            <p class="intro-text">
-              Backend-focused engineer with 4 years of experience building Java
-              applications, scalable services, and business systems.
-            </p>
-          </section>
+      <main class="resume-sheet">
+        <section class="sheet-header">
+          <div class="identity-block">
+            <p class="sheet-tag">Curriculum Vitae</p>
+            <h1>Trinh Nhat Hung</h1>
+            <p class="role-line">Java Developer</p>
+            <ul class="header-meta">
+              <li>Hai Chau, Da Nang</li>
+              <li><a href="tel:0397288053">0397288053</a></li>
+              <li><a href="mailto:nhathungs@gmail.com">nhathungs@gmail.com</a></li>
+            </ul>
+          </div>
 
-          <section class="panel">
-            <h3 class="section-title">Profile</h3>
-            <dl class="profile-list">
-              <div>
-                <dt>Phone</dt>
-                <dd><a href="tel:0397288053">0397288053</a></dd>
-              </div>
-              <div>
-                <dt>Date of birth</dt>
-                <dd>10/01/2000</dd>
-              </div>
-              <div>
-                <dt>Email</dt>
-                <dd><a href="mailto:nhathungs@gmail.com">nhathungs@gmail.com</a></dd>
-              </div>
-              <div>
-                <dt>LinkedIn</dt>
-                <dd>
-                  <a
-                    href="https://www.linkedin.com/in/hung-trinh-0840b9262"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    hung-trinh-0840b9262
-                  </a>
-                </dd>
-              </div>
-              <div>
-                <dt>GitHub</dt>
-                <dd>
-                  <a
-                    href="https://github.com/TrinhNhatHung"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    TrinhNhatHung
-                  </a>
-                </dd>
-              </div>
-              <div>
-                <dt>Address</dt>
-                <dd>Hai Chau, Da Nang</dd>
-              </div>
-            </dl>
-          </section>
-
-          <section class="panel">
-            <h3 class="section-title">Skills</h3>
-
-            <div class="skill-group">
-              <h4>Backend</h4>
-              <ul>
-                <li>Java Core, Spring Boot, Spring AOP</li>
-                <li>Spring Security, Spring Cloud</li>
-                <li>ORM (JPA, Hibernate)</li>
-                <li>Elasticsearch</li>
-                <li>OAuth2</li>
-                <li>Kafka, RabbitMQ (basic knowledge)</li>
-              </ul>
-            </div>
-
-            <div class="skill-group">
-              <h4>Architecture</h4>
-              <ul>
-                <li>DDD architecture</li>
-              </ul>
-            </div>
-
-            <div class="skill-group">
-              <h4>Database</h4>
-              <ul>
-                <li>PostgreSQL, SQL Server</li>
-              </ul>
-            </div>
-
-            <div class="skill-group">
-              <h4>Frontend</h4>
-              <ul>
-                <li>ReactJS, NextJS</li>
-              </ul>
-            </div>
-
-            <div class="skill-group">
-              <h4>Testing</h4>
-              <ul>
-                <li>Unit test (Mockito), Selenium</li>
-              </ul>
-            </div>
-
-            <div class="skill-group">
-              <h4>Tools &amp; Workflow</h4>
-              <ul>
-                <li>Git, Jira, Docker</li>
-                <li>Agile/Scrum</li>
-              </ul>
-            </div>
-
-            <div class="skill-group">
-              <h4>AI-Assisted Development</h4>
-              <ul>
-                <li>Prompt Engineering</li>
-                <li>AI-assisted coding tools (Copilot, Claude Code, Codex)</li>
-              </ul>
-            </div>
-          </section>
-        </aside>
-
-        <div class="content">
-          <section class="panel">
-            <h3 class="section-title">Summary</h3>
-            <p class="summary-text">
+          <section class="summary-panel" aria-labelledby="summary-title">
+            <h2 id="summary-title">Summary</h2>
+            <p>
               Backend Developer with 4 years of experience building scalable
               applications using Java and the Spring Framework. Experienced in
               developing microservices architectures and working with
@@ -166,144 +55,122 @@
               systems.
             </p>
           </section>
+        </section>
 
-          <section class="panel">
-            <h3 class="section-title">Work Experience</h3>
-
-            <article class="job">
-              <div class="job-heading">
+        <section class="sheet-body">
+          <aside class="sidebar-column">
+            <section class="resume-section">
+              <h2>Profile</h2>
+              <dl class="profile-grid">
                 <div>
-                  <h4>3S Intersoft JSC</h4>
-                  <p>Java Developer</p>
+                  <dt>Phone</dt>
+                  <dd><a href="tel:0397288053">0397288053</a></dd>
                 </div>
-                <span>04/2024 - now</span>
-              </div>
-              <p class="job-meta">
-                Tech Stack: Java, Jakarta EE, PostgreSQL, Domain-Driven Design
-                (DDD), Multi-Tenant Architecture, i18n
-              </p>
-              <ul>
-                <li>
-                  Developed and maintained core ERP modules including Payroll,
-                  Employee Management, and Attendance Management.
-                </li>
-                <li>
-                  Designed domain models and business logic following
-                  Domain-Driven Design (DDD) principles to manage complex
-                  business domains.
-                </li>
-                <li>
-                  Implemented dynamic payroll calculation logic supporting
-                  complex salary rules, deductions, and tax regulations
-                  compliant with Japanese payroll laws.
-                </li>
-                <li>
-                  Built high-performance payroll processing capable of
-                  generating 5,000 payroll records within 10 minutes and scaling
-                  up to 15,000 records within 15 minutes.
-                </li>
-                <li>
-                  Optimized PostgreSQL performance using query tuning, indexing
-                  strategies, caching, and multi-threaded processing to improve
-                  large-scale data retrieval and processing efficiency.
-                </li>
-                <li>
-                  Designed the system using a multi-tenant architecture with
-                  rate limiting mechanisms to ensure fair resource usage across
-                  tenants.
-                </li>
-                <li>
-                  Ensured system isolation so that heavy processing tasks from
-                  one tenant do not affect the performance of other tenants.
-                </li>
-                <li>
-                  Implemented internationalization (i18n) to support
-                  multi-language user interfaces.
-                </li>
-                <li>
-                  Developed complex document generation features including
-                  payroll reports and deduction statements based on Japanese
-                  regulatory requirements.
-                </li>
-                <li>
-                  Collaborated with cross-functional teams to translate complex
-                  business rules into scalable and maintainable technical
-                  solutions.
-                </li>
-              </ul>
-            </article>
-
-            <article class="job">
-              <div class="job-heading">
                 <div>
-                  <h4>Tarabol Technology JSC</h4>
-                  <p>Java Developer</p>
+                  <dt>Date of birth</dt>
+                  <dd>10/01/2000</dd>
                 </div>
-                <span>04/2023 - 04/2024</span>
-              </div>
-              <p class="job-meta">Topup Course Management System</p>
-              <ul>
-                <li>Analysed and designed business workflows and database schema.</li>
-                <li>
-                  Developed RESTful APIs using Spring Boot following a
-                  three-tier architecture.
-                </li>
-                <li>
-                  Used Spring Security to develop the authentication and
-                  authorization features.
-                </li>
-                <li>
-                  Developed scheduled jobs using cron expressions to update
-                  status of bills, orders and inventories.
-                </li>
-                <li>
-                  Implemented business logic for service fee and payment
-                  calculations.
-                </li>
-                <li>Wrote unit tests using JUnit and Mockito.</li>
-                <li>
-                  Wrote automation tests using Selenium (Serenity) for testing
-                  UI and data display.
-                </li>
-              </ul>
-            </article>
-
-            <article class="job">
-              <div class="job-heading">
                 <div>
-                  <h4>FPT Software</h4>
-                  <p>Java Developer</p>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:nhathungs@gmail.com">nhathungs@gmail.com</a></dd>
                 </div>
-                <span>01/2022 - 01/2023</span>
-              </div>
-              <p class="job-meta">Worked on a life insurance project for Hitachi</p>
-              <ul>
-                <li>
-                  Developed APIs based on design document: CRUD API,
-                  download/upload files.
-                </li>
-                <li>Implemented DAO layer using Hibernate for data access.</li>
-                <li>
-                  Developed business logic such as data and time calculation,
-                  expired conditions, handling string, common utilities for
-                  whole project.
-                </li>
-                <li>Unit test by JUnit and Mockito.</li>
-                <li>
-                  Developed UI by ReactJS and common logic like validate input,
-                  date selection.
-                </li>
-              </ul>
-            </article>
-          </section>
+                <div>
+                  <dt>LinkedIn</dt>
+                  <dd>
+                    <a
+                      href="https://www.linkedin.com/in/hung-trinh-0840b9262"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      linkedin.com/in/hung-trinh-0840b9262
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>GitHub</dt>
+                  <dd>
+                    <a
+                      href="https://github.com/TrinhNhatHung"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      github.com/TrinhNhatHung
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Address</dt>
+                  <dd>Hai Chau, Da Nang</dd>
+                </div>
+              </dl>
+            </section>
 
-          <div class="content-split">
-            <section class="panel">
-              <h3 class="section-title">Education</h3>
-              <div class="simple-item">
-                <div class="simple-heading">
+            <section class="resume-section">
+              <h2>Skills</h2>
+
+              <div class="skill-block">
+                <h3>Backend</h3>
+                <ul>
+                  <li>Java Core, Spring Boot, Spring AOP</li>
+                  <li>Spring Security, Spring Cloud</li>
+                  <li>ORM (JPA, Hibernate)</li>
+                  <li>Elasticsearch</li>
+                  <li>OAuth2</li>
+                  <li>Kafka, RabbitMQ (basic knowledge)</li>
+                </ul>
+              </div>
+
+              <div class="skill-block">
+                <h3>Architecture</h3>
+                <ul>
+                  <li>DDD architecture</li>
+                </ul>
+              </div>
+
+              <div class="skill-block">
+                <h3>Database</h3>
+                <ul>
+                  <li>PostgreSQL, SQL Server</li>
+                </ul>
+              </div>
+
+              <div class="skill-block">
+                <h3>Frontend</h3>
+                <ul>
+                  <li>ReactJS, NextJS</li>
+                </ul>
+              </div>
+
+              <div class="skill-block">
+                <h3>Testing</h3>
+                <ul>
+                  <li>Unit test (Mockito), Selenium</li>
+                </ul>
+              </div>
+
+              <div class="skill-block">
+                <h3>Tools &amp; Workflow</h3>
+                <ul>
+                  <li>Git, Jira, Docker</li>
+                  <li>Agile/Scrum</li>
+                </ul>
+              </div>
+
+              <div class="skill-block">
+                <h3>AI-Assisted Development</h3>
+                <ul>
+                  <li>Prompt Engineering</li>
+                  <li>AI-assisted coding tools (Copilot, Claude Code, Codex)</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="resume-section">
+              <h2>Education</h2>
+              <article class="mini-entry">
+                <div class="mini-entry-head">
                   <div>
-                    <h4>Bachelor of Information Technology</h4>
+                    <h3>Bachelor of Information Technology</h3>
                     <p>Da Nang University of Technology</p>
                   </div>
                   <span>2018 - 2023</span>
@@ -311,22 +178,155 @@
                 <ul>
                   <li>GPA: 3.48</li>
                 </ul>
-              </div>
+              </article>
             </section>
 
-            <section class="panel">
-              <h3 class="section-title">Certificate</h3>
-              <div class="simple-item">
-                <div class="simple-heading">
-                  <h4>2023</h4>
+            <section class="resume-section">
+              <h2>Certificate</h2>
+              <article class="mini-entry">
+                <div class="mini-entry-head">
+                  <h3>2023</h3>
                 </div>
                 <ul>
                   <li>Toeic: 700</li>
                 </ul>
-              </div>
+              </article>
+            </section>
+          </aside>
+
+          <div class="main-column">
+            <section class="resume-section">
+              <h2>Work Experience</h2>
+
+              <article class="experience-entry">
+                <div class="entry-head">
+                  <div>
+                    <h3>3S Intersoft JSC</h3>
+                    <p>Java Developer</p>
+                  </div>
+                  <span>04/2024 - now</span>
+                </div>
+                <p class="entry-meta">
+                  Tech Stack: Java, Jakarta EE, PostgreSQL, Domain-Driven Design
+                  (DDD), Multi-Tenant Architecture, i18n
+                </p>
+                <ul>
+                  <li>
+                    Developed and maintained core ERP modules including Payroll,
+                    Employee Management, and Attendance Management.
+                  </li>
+                  <li>
+                    Designed domain models and business logic following
+                    Domain-Driven Design (DDD) principles to manage complex
+                    business domains.
+                  </li>
+                  <li>
+                    Implemented dynamic payroll calculation logic supporting
+                    complex salary rules, deductions, and tax regulations
+                    compliant with Japanese payroll laws.
+                  </li>
+                  <li>
+                    Built high-performance payroll processing capable of
+                    generating 5,000 payroll records within 10 minutes and
+                    scaling up to 15,000 records within 15 minutes.
+                  </li>
+                  <li>
+                    Optimized PostgreSQL performance using query tuning,
+                    indexing strategies, caching, and multi-threaded processing
+                    to improve large-scale data retrieval and processing
+                    efficiency.
+                  </li>
+                  <li>
+                    Designed the system using a multi-tenant architecture with
+                    rate limiting mechanisms to ensure fair resource usage
+                    across tenants.
+                  </li>
+                  <li>
+                    Ensured system isolation so that heavy processing tasks from
+                    one tenant do not affect the performance of other tenants.
+                  </li>
+                  <li>
+                    Implemented internationalization (i18n) to support
+                    multi-language user interfaces.
+                  </li>
+                  <li>
+                    Developed complex document generation features including
+                    payroll reports and deduction statements based on Japanese
+                    regulatory requirements.
+                  </li>
+                  <li>
+                    Collaborated with cross-functional teams to translate
+                    complex business rules into scalable and maintainable
+                    technical solutions.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="experience-entry">
+                <div class="entry-head">
+                  <div>
+                    <h3>Tarabol Technology JSC</h3>
+                    <p>Java Developer</p>
+                  </div>
+                  <span>04/2023 - 04/2024</span>
+                </div>
+                <p class="entry-meta">Topup Course Management System</p>
+                <ul>
+                  <li>Analysed and designed business workflows and database schema.</li>
+                  <li>
+                    Developed RESTful APIs using Spring Boot following a
+                    three-tier architecture.
+                  </li>
+                  <li>
+                    Used Spring Security to develop the authentication and
+                    authorization features.
+                  </li>
+                  <li>
+                    Developed scheduled jobs using cron expressions to update
+                    status of bills, orders and inventories.
+                  </li>
+                  <li>
+                    Implemented business logic for service fee and payment
+                    calculations.
+                  </li>
+                  <li>Wrote unit tests using JUnit and Mockito.</li>
+                  <li>
+                    Wrote automation tests using Selenium (Serenity) for
+                    testing UI and data display.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="experience-entry">
+                <div class="entry-head">
+                  <div>
+                    <h3>FPT Software</h3>
+                    <p>Java Developer</p>
+                  </div>
+                  <span>01/2022 - 01/2023</span>
+                </div>
+                <p class="entry-meta">Worked on a life insurance project for Hitachi</p>
+                <ul>
+                  <li>
+                    Developed APIs based on design document: CRUD API,
+                    download/upload files.
+                  </li>
+                  <li>Implemented DAO layer using Hibernate for data access.</li>
+                  <li>
+                    Developed business logic such as data and time calculation,
+                    expired conditions, handling string, common utilities for
+                    whole project.
+                  </li>
+                  <li>Unit test by JUnit and Mockito.</li>
+                  <li>
+                    Developed UI by ReactJS and common logic like validate
+                    input, date selection.
+                  </li>
+                </ul>
+              </article>
             </section>
           </div>
-        </div>
+        </section>
       </main>
     </div>
 
@@ -335,8 +335,8 @@
         const root = document.documentElement;
         const toggle = document.querySelector("[data-theme-toggle]");
         const label = document.querySelector("[data-theme-label]");
-        const saved = localStorage.getItem("theme");
-        const initialTheme = saved || "light";
+        const savedTheme = localStorage.getItem("theme");
+        const initialTheme = savedTheme || "light";
 
         function setTheme(theme) {
           const isDark = theme === "dark";
